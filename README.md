@@ -9,13 +9,16 @@
 
 # Victor Junio Grigoleto Chicas
 
-👋 Olá! Eu sou o Victor, tenho 20 anos e sou brasileiro. Sou formado em Informática para internet pela ETEC (Escola Técnica Estadual Professor Armando José Farinazzo) atualmente curso  Sistemas de Informação na faculdade FEF (Fundação Educacional de Fernandópoli). Trabalho no setor de TI do FrigoEstrela, prestando suporte aos usuários, o que tem desenvolvido ainda mais minha empatia, paciência e habilidades de comunicação. Essa experiência tem sido essencial para fortalecer meu relacionamento interpessoal e facilitar o trabalho em equipe. Tenho grande interesse por tecnologia e estou sempre em busca de novos aprendizados para aprimorar meus conhecimentos e contribuir de forma eficaz no ambiente profissional.
+👋 Olá! Eu sou o Victor, tenho 20 anos e sou brasileiro. Sou formado em Informática para internet pela ETEC (Escola Técnica Estadual Professor Armando José Farinazzo) e em Sistemas de Informação na faculdade FEF (Fundação Educacional de Fernandópoli).
+</div>
+<div align="center">
+Atualmente, faço parte da equipe da Ascont, onde atuo como estagiário de programação. No dia a dia, trabalho com a linguagem Delphi, realizando manutenção, correções e melhorias em sistemas comerciais.
+Essa experiência tem contribuído significativamente para o meu desenvolvimento profissional, permitindo que eu aprimore meus conhecimentos em programação, bancos de dados e SQL, além de desenvolver competências como trabalho em equipe, organização e resolução de problemas
 </div>
 
-## Linguagem de programação que utilizo no meu trabalho 💻
+ 
 
-- 🦓 ZPL (Zebra Programming Language) é uma linguagem de programação usada para controlar impressoras térmicas, principalmente da marca Zebra. Com ela, é possível criar etiquetas com códigos de barras, textos, formas, imagens e formatos personalizados. Muito utilizada em ambientes industriais, logísticos e comerciais, a ZPL permite criar etiquetas de maneira automatizada, precisa e em alta velocidade, sendo ideal para ambientes onde a produtividade e o controle são fundamentais.
-#
+
 
 <div align="center">
   
